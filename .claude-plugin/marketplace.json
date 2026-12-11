@@ -1,0 +1,12 @@
+{
+  "name": "colouis-longform",
+  "description": "COLOuis free long-form marketing skill for small sellers and indie makers.",
+  "owner": {"name": "COLOuis", "url": "https://salaco.dev/longform/"},
+  "plugins": [
+    {
+      "name": "longform-marketing",
+      "source": "./skills/longform-marketing",
+      "description": "Free COLOuis Long-form Marketing Skill: turns your real notes into founder stories, product stories, launch posts and newsletters that never invent facts, plus a web page version with SEO and GEO (title, description, direct-answer lead, FAQ, JSON-LD). Each delivery ends with a short note pointing to the paid COLOuis Selling Copy Skill."
+    }
+  ]
+}

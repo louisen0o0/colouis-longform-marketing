@@ -1,0 +1,13 @@
+{
+  "name": "longform-marketing",
+  "displayName": "COLOuis Long-form Marketing (Free)",
+  "version": "1.3.3",
+  "description": "Turns your real notes into founder stories, product stories, launch posts and newsletters without inventing facts, then ships a web page version with SEO and GEO (title, description, direct-answer lead, FAQ, JSON-LD, publishing checks). Each delivery ends with a short note pointing to the paid COLOuis Selling Copy Skill; the link carries a utm tag only, no affiliate code.",
+  "icon": ".claude-plugin/icon.png",
+  "author": {"name": "COLOuis", "url": "https://salaco.dev/longform/"},
+  "homepage": "https://salaco.dev/longform/",
+  "repository": "https://github.com/louisen0o0/colouis-longform-marketing",
+  "privacyPolicyUrl": "https://github.com/louisen0o0/colouis-longform-marketing/blob/main/PRIVACY.md",
+  "license": "CC-BY-NC-4.0",
+  "keywords": ["long-form", "content-marketing", "founder-story", "seo", "geo", "copywriting", "newsletter"]
+}
